@@ -392,6 +392,4 @@ This project is open source and available for educational purposes.
 
 ### ⭐ Star this repo if you find it helpful!
 
-**Made with ❤️ using Spring Boot**
-
 </div>
